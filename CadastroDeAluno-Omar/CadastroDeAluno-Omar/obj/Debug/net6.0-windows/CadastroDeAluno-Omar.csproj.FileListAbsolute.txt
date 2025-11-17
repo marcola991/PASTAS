@@ -1,0 +1,17 @@
+C:\Users\professor\source\repos\CadastroDeAluno-Omar\CadastroDeAluno-Omar\bin\Debug\net6.0-windows\CadastroDeAluno-Omar.exe
+C:\Users\professor\source\repos\CadastroDeAluno-Omar\CadastroDeAluno-Omar\bin\Debug\net6.0-windows\CadastroDeAluno-Omar.deps.json
+C:\Users\professor\source\repos\CadastroDeAluno-Omar\CadastroDeAluno-Omar\bin\Debug\net6.0-windows\CadastroDeAluno-Omar.runtimeconfig.json
+C:\Users\professor\source\repos\CadastroDeAluno-Omar\CadastroDeAluno-Omar\bin\Debug\net6.0-windows\CadastroDeAluno-Omar.dll
+C:\Users\professor\source\repos\CadastroDeAluno-Omar\CadastroDeAluno-Omar\bin\Debug\net6.0-windows\CadastroDeAluno-Omar.pdb
+C:\Users\professor\source\repos\CadastroDeAluno-Omar\CadastroDeAluno-Omar\obj\Debug\net6.0-windows\CadastroDeAluno-Omar.csproj.AssemblyReference.cache
+C:\Users\professor\source\repos\CadastroDeAluno-Omar\CadastroDeAluno-Omar\obj\Debug\net6.0-windows\CadastroDeAluno_Omar.Form1.resources
+C:\Users\professor\source\repos\CadastroDeAluno-Omar\CadastroDeAluno-Omar\obj\Debug\net6.0-windows\CadastroDeAluno-Omar.csproj.GenerateResource.cache
+C:\Users\professor\source\repos\CadastroDeAluno-Omar\CadastroDeAluno-Omar\obj\Debug\net6.0-windows\CadastroDeAluno-Omar.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\professor\source\repos\CadastroDeAluno-Omar\CadastroDeAluno-Omar\obj\Debug\net6.0-windows\CadastroDeAluno-Omar.AssemblyInfoInputs.cache
+C:\Users\professor\source\repos\CadastroDeAluno-Omar\CadastroDeAluno-Omar\obj\Debug\net6.0-windows\CadastroDeAluno-Omar.AssemblyInfo.cs
+C:\Users\professor\source\repos\CadastroDeAluno-Omar\CadastroDeAluno-Omar\obj\Debug\net6.0-windows\CadastroDeAluno-Omar.csproj.CoreCompileInputs.cache
+C:\Users\professor\source\repos\CadastroDeAluno-Omar\CadastroDeAluno-Omar\obj\Debug\net6.0-windows\CadastroDeAluno-Omar.dll
+C:\Users\professor\source\repos\CadastroDeAluno-Omar\CadastroDeAluno-Omar\obj\Debug\net6.0-windows\refint\CadastroDeAluno-Omar.dll
+C:\Users\professor\source\repos\CadastroDeAluno-Omar\CadastroDeAluno-Omar\obj\Debug\net6.0-windows\CadastroDeAluno-Omar.pdb
+C:\Users\professor\source\repos\CadastroDeAluno-Omar\CadastroDeAluno-Omar\obj\Debug\net6.0-windows\CadastroDeAluno-Omar.genruntimeconfig.cache
+C:\Users\professor\source\repos\CadastroDeAluno-Omar\CadastroDeAluno-Omar\obj\Debug\net6.0-windows\ref\CadastroDeAluno-Omar.dll

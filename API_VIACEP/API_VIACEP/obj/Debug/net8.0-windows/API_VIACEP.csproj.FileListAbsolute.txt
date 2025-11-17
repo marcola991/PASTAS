@@ -1,0 +1,16 @@
+C:\Users\professor\source\repos\API_VIACEP\API_VIACEP\bin\Debug\net8.0-windows\API_VIACEP.exe
+C:\Users\professor\source\repos\API_VIACEP\API_VIACEP\bin\Debug\net8.0-windows\API_VIACEP.deps.json
+C:\Users\professor\source\repos\API_VIACEP\API_VIACEP\bin\Debug\net8.0-windows\API_VIACEP.runtimeconfig.json
+C:\Users\professor\source\repos\API_VIACEP\API_VIACEP\bin\Debug\net8.0-windows\API_VIACEP.dll
+C:\Users\professor\source\repos\API_VIACEP\API_VIACEP\bin\Debug\net8.0-windows\API_VIACEP.pdb
+C:\Users\professor\source\repos\API_VIACEP\API_VIACEP\obj\Debug\net8.0-windows\API_VIACEP.Form1.resources
+C:\Users\professor\source\repos\API_VIACEP\API_VIACEP\obj\Debug\net8.0-windows\API_VIACEP.csproj.GenerateResource.cache
+C:\Users\professor\source\repos\API_VIACEP\API_VIACEP\obj\Debug\net8.0-windows\API_VIACEP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\professor\source\repos\API_VIACEP\API_VIACEP\obj\Debug\net8.0-windows\API_VIACEP.AssemblyInfoInputs.cache
+C:\Users\professor\source\repos\API_VIACEP\API_VIACEP\obj\Debug\net8.0-windows\API_VIACEP.AssemblyInfo.cs
+C:\Users\professor\source\repos\API_VIACEP\API_VIACEP\obj\Debug\net8.0-windows\API_VIACEP.csproj.CoreCompileInputs.cache
+C:\Users\professor\source\repos\API_VIACEP\API_VIACEP\obj\Debug\net8.0-windows\API_VIACEP.dll
+C:\Users\professor\source\repos\API_VIACEP\API_VIACEP\obj\Debug\net8.0-windows\refint\API_VIACEP.dll
+C:\Users\professor\source\repos\API_VIACEP\API_VIACEP\obj\Debug\net8.0-windows\API_VIACEP.pdb
+C:\Users\professor\source\repos\API_VIACEP\API_VIACEP\obj\Debug\net8.0-windows\API_VIACEP.genruntimeconfig.cache
+C:\Users\professor\source\repos\API_VIACEP\API_VIACEP\obj\Debug\net8.0-windows\ref\API_VIACEP.dll
